@@ -67,11 +67,11 @@
     }
   },
   "11.3": {
-    "version": "11.3.22",
-    "url": "https://ftp.drupal.org/files/projects/drupal-11.3.22.tar.gz",
-    "md5": "df0103a1550b06127954d388fcd6043c",
-    "date": 1795023020,
-    "notes": "https://www.drupal.org/project/drupal/releases/11.3.22",
+    "version": "11.3.23",
+    "url": "https://ftp.drupal.org/files/projects/drupal-11.3.23.tar.gz",
+    "md5": "82f25a2170adbead1ef4e67ad24bafe0",
+    "date": 1795628962,
+    "notes": "https://www.drupal.org/project/drupal/releases/11.3.23",
     "phpVersions": [
       "8.5",
       "8.4"
