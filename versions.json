@@ -45,11 +45,11 @@
   },
   "11.5": null,
   "11.4": {
-    "version": "11.4.13",
-    "url": "https://ftp.drupal.org/files/projects/drupal-11.4.13.tar.gz",
-    "md5": "38c2e36374e9b10b7cc80bde88a036e6",
-    "date": 1795020768,
-    "notes": "https://www.drupal.org/project/drupal/releases/11.4.13",
+    "version": "11.4.14",
+    "url": "https://ftp.drupal.org/files/projects/drupal-11.4.14.tar.gz",
+    "md5": "afd71d0af1d82e51671fc815a1d6624b",
+    "date": 1795625876,
+    "notes": "https://www.drupal.org/project/drupal/releases/11.4.14",
     "phpVersions": [
       "8.5",
       "8.4"
