@@ -1,10 +1,10 @@
 {
   "12.0-rc": {
-    "version": "12.0.0-beta2",
-    "url": "https://ftp.drupal.org/files/projects/drupal-12.0.0-beta2.tar.gz",
-    "md5": "9ccddc10ddc9c4d937a4bb7b1aa2a85d",
-    "date": 1792015062,
-    "notes": "https://www.drupal.org/project/drupal/releases/12.0.0-beta2",
+    "version": "12.0.0-rc1",
+    "url": "https://ftp.drupal.org/files/projects/drupal-12.0.0-rc1.tar.gz",
+    "md5": "89e2b0d46e52ab7b1dad0810a2ade45b",
+    "date": 1795804638,
+    "notes": "https://www.drupal.org/project/drupal/releases/12.0.0-rc1",
     "phpVersions": [
       "8.5"
     ],
