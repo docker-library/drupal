@@ -22,11 +22,11 @@
   },
   "12.0": null,
   "11.5-rc": {
-    "version": "11.5.0-beta1",
-    "url": "https://ftp.drupal.org/files/projects/drupal-11.5.0-beta1.tar.gz",
-    "md5": "b71475c7d2708bed9d5b30dd8e357085",
-    "date": 1792076977,
-    "notes": "https://www.drupal.org/project/drupal/releases/11.5.0-beta1",
+    "version": "11.5.0-rc1",
+    "url": "https://ftp.drupal.org/files/projects/drupal-11.5.0-rc1.tar.gz",
+    "md5": "4fb89e9faf56b3880aeafe6c4a986018",
+    "date": 1796333029,
+    "notes": "https://www.drupal.org/project/drupal/releases/11.5.0-rc1",
     "phpVersions": [
       "8.5",
       "8.4"
