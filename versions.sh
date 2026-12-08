@@ -136,8 +136,8 @@ for version in "${versions[@]}"; do
 			variants: [
 				"trixie",
 				"bookworm",
+				"alpine3.25",
 				"alpine3.24",
-				"alpine3.23",
 				empty
 				| if startswith("alpine") then empty else
 						"apache-" + .
