@@ -2,8 +2,8 @@
 set -Eeuo pipefail
 
 declare -A aliases=(
-	[12.0]='12'
-	[11.4]='11 latest'
+	[12.0]='12 latest'
+	[11.5]='11'
 )
 
 defaultDebianSuite='trixie'
