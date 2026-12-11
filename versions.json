@@ -1,5 +1,4 @@
 {
-  "12.0-rc": null,
   "12.0": {
     "version": "12.0.0",
     "url": "https://ftp.drupal.org/files/projects/drupal-12.0.0.tar.gz",
@@ -21,7 +20,6 @@
       "version": "2"
     }
   },
-  "11.5-rc": null,
   "11.5": {
     "version": "11.5.0",
     "url": "https://ftp.drupal.org/files/projects/drupal-11.5.0.tar.gz",
@@ -65,6 +63,5 @@
     "composer": {
       "version": "2"
     }
-  },
-  "11.3": null
+  }
 }
