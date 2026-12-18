@@ -25,7 +25,7 @@
     "url": "https://ftp.drupal.org/files/projects/drupal-11.5.1.tar.gz",
     "md5": "309a430c863f27c90e2b1733cc5ac072",
     "date": 1797443717,
-    "notes": "https://www.drupal.org/project/drupal/releases/11.5.1",
+    "notes": "https://classic.drupal.org/project/drupal/releases/11.5.1",
     "phpVersions": [
       "8.5",
       "8.4"
