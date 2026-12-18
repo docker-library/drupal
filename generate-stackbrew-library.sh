@@ -4,6 +4,7 @@ set -Eeuo pipefail
 declare -A aliases=(
 	[12.0]='12 latest'
 	[11.5]='11'
+	[10.6]='10'
 )
 
 defaultDebianSuite='trixie'
@@ -14,6 +15,7 @@ declare -A debianSuites=(
 defaultPhpVersion='php8.5'
 declare -A defaultPhpVersions=(
 	#[11.3]='php8.4'
+	[10.6]='php8.4'
 # https://www.drupal.org/docs/system-requirements/php-requirements
 )
 
