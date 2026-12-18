@@ -47,7 +47,7 @@
     "url": "https://ftp.drupal.org/files/projects/drupal-11.4.15.tar.gz",
     "md5": "ecc47bba9cc311aab8f11e6e910a9e88",
     "date": 1797442439,
-    "notes": "https://www.drupal.org/project/drupal/releases/11.4.15",
+    "notes": "https://classic.drupal.org/project/drupal/releases/11.4.15",
     "phpVersions": [
       "8.5",
       "8.4"
