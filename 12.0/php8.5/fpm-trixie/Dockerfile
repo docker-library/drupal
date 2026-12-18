@@ -67,7 +67,7 @@ RUN { \
 
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/
 
-# 2026-12-16: https://www.drupal.org/project/drupal/releases/12.0.1
+# 2026-12-16: https://classic.drupal.org/project/drupal/releases/12.0.1
 ENV DRUPAL_VERSION 12.0.1
 
 # https://github.com/docker-library/drupal/pull/259
